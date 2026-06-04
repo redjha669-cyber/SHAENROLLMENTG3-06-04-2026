@@ -1,0 +1,23 @@
+{
+  "name": "shacses-enrollment-system",
+  "version": "1.0.0",
+  "description": "Enrollment system with local database for Sacred Heart Academy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "enrollment",
+    "database",
+    "local"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "mongoose": "^7.8.9"
+  }
+}

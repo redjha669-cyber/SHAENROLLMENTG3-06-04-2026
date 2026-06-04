@@ -1,0 +1,244 @@
+{
+  "enrollments": [
+    {
+      "studentInfo": {
+        "lrn": "400969150391",
+        "firstName": "David Kiann",
+        "middleName": "Salazar",
+        "lastName": "Castro",
+        "suffix": "",
+        "sex": "male",
+        "dateOfBirth": "2001-12-19",
+        "age": 24,
+        "contactNumber": "09063952462",
+        "email": "davidkiann19@gmail.com",
+        "schoolLastAttended": "Grace of Shekinah School",
+        "gwa": "98",
+        "strand": "humss",
+        "gradeLevel": "11"
+      },
+      "parentsInfo": {
+        "fatherName": "Dennies Castro",
+        "fatherContact": "09972474971",
+        "fatherAlumni": "yes",
+        "fatherGraduatedYear": "1975",
+        "motherName": "Filomena Castro",
+        "motherContact": "09972474971",
+        "motherAlumni": "no",
+        "motherGraduatedYear": "N/A"
+      },
+      "addressInfo": {
+        "province": "bulacan",
+        "city": "bocaue",
+        "barangay": "barangay-1"
+      },
+      "emergencyContact": {
+        "name": "suru",
+        "relationship": "idol",
+        "contactNumber": "09123123123"
+      },
+      "id": 1769827570625,
+      "enrollmentDate": "2026-01-31T02:46:10.625Z"
+    },
+    {
+      "studentInfo": {
+        "lrn": "105158140091",
+        "firstName": "Ghilmar",
+        "middleName": "Teng",
+        "lastName": "Sanchez",
+        "suffix": "",
+        "sex": "male",
+        "dateOfBirth": "2008-01-16",
+        "age": 18,
+        "contactNumber": "09162915509",
+        "email": "sanchezghilmar8@gmail.com",
+        "schoolLastAttended": "San Gabriel National High School",
+        "gwa": "96",
+        "strand": "stem",
+        "gradeLevel": "11"
+      },
+      "parentsInfo": {
+        "fatherName": "Rogelio V. Sajkndk",
+        "fatherContact": "2903208",
+        "fatherAlumni": "yes",
+        "fatherGraduatedYear": "2001",
+        "motherName": "iuewd jeb jwieuqywi",
+        "motherContact": "21739218",
+        "motherAlumni": "no",
+        "motherGraduatedYear": "N/A"
+      },
+      "addressInfo": {
+        "province": "benguet",
+        "city": "puguis",
+        "barangay": "barangay-4"
+      },
+      "emergencyContact": {
+        "name": "qe2e",
+        "relationship": "wedfs",
+        "contactNumber": "1324"
+      },
+      "id": 1769828455378,
+      "enrollmentDate": "2026-01-31T03:00:55.378Z"
+    },
+    {
+      "studentInfo": {
+        "lrn": "152153324335",
+        "firstName": "Mar Guiller",
+        "middleName": "Sican",
+        "lastName": "Guevarra",
+        "suffix": "",
+        "sex": "male",
+        "dateOfBirth": "2008-04-07",
+        "age": 17,
+        "contactNumber": "09675930785",
+        "email": "gmarguiiler@gmail.com",
+        "schoolLastAttended": "catmon national high school ",
+        "gwa": "90",
+        "strand": "tvl-ict",
+        "gradeLevel": "11"
+      },
+      "parentsInfo": {
+        "fatherName": "mario guevarra",
+        "fatherContact": "09675930785",
+        "fatherAlumni": "no",
+        "fatherGraduatedYear": "N/A",
+        "motherName": "genilyn guevarra",
+        "motherContact": "09675930785",
+        "motherAlumni": "no",
+        "motherGraduatedYear": "N/A"
+      },
+      "addressInfo": {
+        "province": "bulacan",
+        "city": "santa-maria",
+        "barangay": "bulac"
+      },
+      "emergencyContact": {
+        "name": "genilyn s. guevarra ",
+        "relationship": "parent ",
+        "contactNumber": "09675930785"
+      },
+      "id": 1769828992388,
+      "enrollmentDate": "2026-01-31T03:09:52.388Z"
+    },
+    {
+      "studentInfo": {
+        "lrn": "123456789101",
+        "firstName": "Jhared",
+        "middleName": "G",
+        "lastName": "Domer",
+        "suffix": "4th",
+        "sex": "female",
+        "dateOfBirth": "1999-12-18",
+        "age": 26,
+        "contactNumber": "09532321234",
+        "email": "redjha669@gmail.com",
+        "schoolLastAttended": "FFHNAS",
+        "gwa": "99",
+        "strand": "stem",
+        "gradeLevel": "12"
+      },
+      "parentsInfo": {
+        "fatherName": "Jhared G Dagulpo",
+        "fatherContact": "09423293421",
+        "fatherAlumni": "yes",
+        "fatherGraduatedYear": "1996",
+        "motherName": "Jha G Mama",
+        "motherContact": "09082382773",
+        "motherAlumni": "no",
+        "motherGraduatedYear": "N/A"
+      },
+      "addressInfo": {
+        "province": "bulacan",
+        "city": "pandi",
+        "barangay": "barangay-3"
+      },
+      "emergencyContact": {
+        "name": "Jha MAMA",
+        "relationship": "father",
+        "contactNumber": "09832749291"
+      },
+      "id": 1769829240728,
+      "enrollmentDate": "2026-01-31T03:14:00.728Z"
+    },
+    {
+      "studentInfo": {
+        "lrn": "012345697867",
+        "firstName": "Julia shane",
+        "middleName": "S",
+        "lastName": "Ili",
+        "suffix": "",
+        "sex": "female",
+        "dateOfBirth": "2026-04-13",
+        "age": -1,
+        "contactNumber": "09123123123",
+        "email": "shanexpaula@gmail.com",
+        "schoolLastAttended": "SGNHS",
+        "gwa": "99",
+        "strand": "tvl-he",
+        "gradeLevel": "11"
+      },
+      "parentsInfo": {
+        "fatherName": "Jhared",
+        "fatherContact": "09123123123",
+        "fatherAlumni": "no",
+        "fatherGraduatedYear": "N/A",
+        "motherName": "Ian",
+        "motherContact": "09123123123",
+        "motherAlumni": "yes",
+        "motherGraduatedYear": "1999"
+      },
+      "addressInfo": {
+        "province": "bulacan",
+        "city": "santa-maria",
+        "barangay": "mahabang-parang"
+      },
+      "emergencyContact": {
+        "name": "CJ",
+        "relationship": "tito",
+        "contactNumber": "09123123123"
+      },
+      "id": 1769833134849,
+      "enrollmentDate": "2026-01-31T04:18:54.849Z"
+    },
+    {
+      "studentInfo": {
+        "lrn": "123123123123",
+        "firstName": "asdwasd",
+        "middleName": "asdwa",
+        "lastName": "asdwasdwa",
+        "suffix": "",
+        "sex": "male",
+        "dateOfBirth": "2009-06-17",
+        "age": 16,
+        "contactNumber": "12312312312",
+        "email": "redjha669@gmail.com",
+        "schoolLastAttended": "asdwasd",
+        "gwa": "99",
+        "strand": "",
+        "gradeLevel": ""
+      },
+      "parentsInfo": {
+        "fatherName": "asdwasd",
+        "fatherContact": "12312312312",
+        "fatherAlumni": "no",
+        "fatherGraduatedYear": "N/A",
+        "motherName": "123121231231",
+        "motherContact": "12312312312",
+        "motherAlumni": "no",
+        "motherGraduatedYear": "N/A"
+      },
+      "addressInfo": {
+        "province": "abra",
+        "city": "bangued",
+        "barangay": "barangay-2"
+      },
+      "emergencyContact": {
+        "name": "123123123",
+        "relationship": "123123123",
+        "contactNumber": "123123123"
+      },
+      "id": 1771213362132,
+      "enrollmentDate": "2026-02-16T03:42:42.132Z"
+    }
+  ]
+}
